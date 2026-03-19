@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    background-color: hsl(30, 54%, 90%);
+    font-family: 'Outfit', sans-serif;
+}
+
+.container {
+    width: 90%;
+    max-width: 600px;
+    margin: 50px auto;
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    color: hsl(30, 10%, 34%);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+img {
+    width: 100%;
+    display: block;
+    border-radius: 12px;
+}
+
+h1 {
+    color: black !important;
+    font-family: 'Young Serif';
+    font-weight: bold;
+}
+
+p {
+    color: hsl(30, 10%, 34%);
+    font-weight: 400;
+}
+
+.prep-time {
+    background-color:  hsl(330, 100%, 98%);
+    padding: 10px;
+    border-radius: 10px;  
+}
+
+.prep-time li {
+    margin-bottom: 10px;
+}
+
+h3 {
+    color:  hsl(332, 51%, 32%);
+    margin-left: 15px;
+}
+
+span {
+    font-weight: bold;
+}
+
+h2 {
+    color: hsl(14, 45%, 36%);
+    font-family: 'Young Serif';
+    font-weight: bold;
+}
+
+.ingredient li {
+     margin-bottom: 10px;
+}
+
+section {
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+
+.instructions li{
+margin-bottom: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+td:last-child {
+    font-weight: bold;
+}
+
+strong {
+    color: hsl(14, 45%, 36%);
+}
+
